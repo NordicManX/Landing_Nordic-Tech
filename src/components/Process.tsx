@@ -1,4 +1,4 @@
-import { steps } from "@/config/site";
+﻿import { steps } from "@/config/site";
 import SectionHeading from "./SectionHeading";
 
 export default function Process() {
@@ -10,14 +10,14 @@ export default function Process() {
           title="Simples do início ao fim"
           subtitle="Um processo direto para você resolver tudo sem burocracia."
         />
-        <ol className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
-            <li key={s.title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-ice-500/15 text-sm font-bold text-ice-400">
+            <li key={s.title} className="rounded-2xl border border-line bg-surface shadow-card p-6">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-ice-500/15 text-sm font-bold text-accent">
                 {i + 1}
               </span>
-              <h3 className="mt-4 font-semibold text-white">{s.title}</h3>
-              <p className="mt-2 text-sm text-slate-400">{s.text}</p>
+              <h3 className="mt-4 font-semibold text-fg">{s.title}</h3>
+              <p className="mt-2 text-sm text-muted">{s.text}</p>
             </li>
           ))}
         </ol>

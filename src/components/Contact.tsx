@@ -1,8 +1,8 @@
-import { Clock, Mail, MapPin, type LucideIcon } from "lucide-react";
+﻿import { Clock, Mail, MapPin, type LucideIcon } from "lucide-react";
 import { siteConfig, whatsappLink } from "@/config/site";
 import SectionHeading from "./SectionHeading";
 import ContactForm from "./ContactForm";
-import { InstagramIcon, LinkedinIcon, WhatsAppIcon } from "./icons";
+import { InstagramIcon, WhatsAppIcon } from "./icons";
 
 type Item = {
   label: string;
@@ -17,7 +17,6 @@ export default function Contact() {
     { label: "WhatsApp", value: c.whatsappDisplay, href: whatsappLink(), icon: WhatsAppIcon },
     { label: "E-mail", value: c.email, href: `mailto:${c.email}`, icon: Mail },
     { label: "Instagram", value: c.instagramHandle, href: c.instagram, icon: InstagramIcon },
-    { label: "LinkedIn", value: "Nordic Tech", href: c.linkedin, icon: LinkedinIcon },
     { label: "Endereço", value: c.address, icon: MapPin },
     { label: "Horário", value: c.hours, icon: Clock },
   ];
@@ -31,21 +30,21 @@ export default function Contact() {
           subtitle="Escolha o canal que preferir ou envie uma mensagem pelo formulário."
         />
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-2">
           <ul className="space-y-4">
             {items.map(({ label, value, href, icon: Icon }) => {
               const content = (
                 <>
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-ice-400/10 text-ice-400">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent">
                     <Icon className="h-5 w-5" />
                   </span>
-                  <span>
-                    <span className="block text-xs uppercase tracking-wider text-slate-500">{label}</span>
-                    <span className="block font-medium text-white">{value}</span>
+                  <span className="min-w-0">
+                    <span className="block text-xs uppercase tracking-wider text-subtle">{label}</span>
+                    <span className="block break-words font-medium text-fg">{value}</span>
                   </span>
                 </>
               );
-              const base = "flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4";
+              const base = "flex items-center gap-4 rounded-2xl border border-line bg-surface shadow-card p-4";
               return (
                 <li key={label}>
                   {href ? (

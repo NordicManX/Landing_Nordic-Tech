@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Nordic Tech",
   tagline: "Tecnologia que simplifica o seu negócio",
   description:
-    "Nordic Tech: soluções em TI para empresas e pessoas. Formatação, backup, gerenciamento de servidores e redes, montagem de PCs para escritório e gamer.",
+    "Nordic Tech: soluções em TI para empresas e pessoas.  Gerenciamento de servidores e redes, formatação, backup, montagem de PCs para escritório e gamer.",
   // TODO: troque pela URL real do seu site
   url: "https://www.nordictech.com.br",
   contact: {
@@ -14,10 +14,19 @@ export const siteConfig = {
     email: "contato@nordictech.com.br",
     instagram: "https://instagram.com/nordictech.gtba",
     instagramHandle: "@nordictech.gtba",
-    linkedin: "https://www.linkedin.com/company/nordictech",
+    // LinkedIn desativado por enquanto (o \u00edcone LinkedinIcon continua em components/icons.tsx).
+    // Para reativar, descomente e adicione o item em Contact.tsx e Footer.tsx.
+    // linkedin: "https://www.linkedin.com/company/nordictech",
     address: "Guaratuba, PR - Brasil",
     hours: "Seg a Seg, 24/7",
   },
+};
+
+// Link do sistema externo acessado pelo cliente (aparece no cabeçalho).
+// TODO: troque pela URL real. Deixe "" para esconder o botão.
+export const clientArea = {
+  label: "Área do Cliente",
+  url: "https://nordicdeskti.vercel.app",
 };
 
 export const whatsappLink = (

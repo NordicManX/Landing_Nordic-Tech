@@ -13,8 +13,8 @@ export default function Logo({ className = "", showText = true, size = 36 }: Log
       >
         <defs>
           <linearGradient id="nt-grad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#7dd3fc" />
-            <stop offset="1" stopColor="#6366f1" />
+            <stop style={{ stopColor: "var(--logo-a)" }} />
+            <stop offset="1" style={{ stopColor: "var(--logo-b)" }} />
           </linearGradient>
         </defs>
         <path
@@ -32,7 +32,7 @@ export default function Logo({ className = "", showText = true, size = 36 }: Log
         />
       </svg>
       {showText && (
-        <span className="text-lg font-bold tracking-tight text-white">
+        <span className="text-lg font-bold tracking-tight text-fg">
           Nordic <span className="text-gradient">Tech</span>
         </span>
       )}

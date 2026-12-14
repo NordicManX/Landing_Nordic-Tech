@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, type FormEvent } from "react";
 import { Loader2, Send } from "lucide-react";
@@ -35,19 +35,19 @@ export default function ContactForm() {
   }
 
   const field =
-    "w-full rounded-xl border border-white/10 bg-ink-950/60 px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-ice-400 focus:outline-none focus:ring-2 focus:ring-ice-400/30";
+    "w-full rounded-xl border border-line bg-field px-4 py-3 text-sm text-fg placeholder:text-subtle focus:border-ice-400 focus:outline-none focus:ring-2 focus:ring-ice-400/30";
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4 rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
-      <div className="grid gap-4 sm:grid-cols-2">
+    <form onSubmit={onSubmit} className="space-y-4 rounded-2xl border border-line bg-surface shadow-card p-6 sm:p-8">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className="mb-1.5 block text-sm font-medium text-slate-300">
+          <label htmlFor="name" className="mb-1.5 block text-sm font-medium text-soft">
             Nome
           </label>
           <input id="name" name="name" required minLength={2} maxLength={100} className={field} placeholder="Seu nome" />
         </div>
         <div>
-          <label htmlFor="phone" className="mb-1.5 block text-sm font-medium text-slate-300">
+          <label htmlFor="phone" className="mb-1.5 block text-sm font-medium text-soft">
             Telefone / WhatsApp
           </label>
           <input id="phone" name="phone" maxLength={30} className={field} placeholder="(11) 99999-9999" />
@@ -55,14 +55,14 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="email" className="mb-1.5 block text-sm font-medium text-slate-300">
+        <label htmlFor="email" className="mb-1.5 block text-sm font-medium text-soft">
           E-mail
         </label>
         <input id="email" name="email" type="email" required maxLength={150} className={field} placeholder="voce@empresa.com" />
       </div>
 
       <div>
-        <label htmlFor="service" className="mb-1.5 block text-sm font-medium text-slate-300">
+        <label htmlFor="service" className="mb-1.5 block text-sm font-medium text-soft">
           Serviço de interesse
         </label>
         <select id="service" name="service" defaultValue="" className={field}>
@@ -76,7 +76,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-1.5 block text-sm font-medium text-slate-300">
+        <label htmlFor="message" className="mb-1.5 block text-sm font-medium text-soft">
           Mensagem
         </label>
         <textarea id="message" name="message" required minLength={5} maxLength={2000} rows={5} className={field} placeholder="Conte como podemos ajudar..." />
@@ -88,7 +88,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ice-500 px-6 py-3.5 font-semibold text-white transition hover:bg-ice-600 disabled:opacity-60"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ice-600 px-6 py-3.5 font-semibold text-white transition hover:bg-ice-700 disabled:opacity-60"
       >
         {status === "loading" ? <Loader2 size={18} className="animate-spin" /> : <Send size={18} />}
         {status === "loading" ? "Enviando..." : "Enviar mensagem"}

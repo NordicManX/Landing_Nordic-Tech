@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSupabase } from "@/lib/supabase";
+import { isEmailConfigured, sendContactEmail } from "@/lib/email";
 
 export const runtime = "nodejs";
 
@@ -36,7 +37,7 @@ export async function POST(req: Request) {
   }
 
   const supabase = getSupabase();
-  if (!supabase) {
+  if (!supabase && !isEmailConfigured) {
     return NextResponse.json(
       {
         ok: false,
@@ -46,12 +47,21 @@ export async function POST(req: Request) {
     );
   }
 
-  const { error } = await supabase
-    .from("contacts")
-    .insert({ name, email, phone: phone || null, service: service || null, message });
+  // Salva no Supabase (se configurado) e envia e-mail (se configurado).
+  // Considera sucesso se ao menos um dos dois funcionar.
+  const [saved, emailed] = await Promise.all([
+    (async () => {
+      if (!supabase) return false;
+      const { error } = await supabase
+        .from("contacts")
+        .insert({ name, email, phone: phone || null, service: service || null, message });
+      if (error) console.error("[contact] supabase error:", error.message);
+      return !error;
+    })(),
+    sendContactEmail({ name, email, phone, service, message }),
+  ]);
 
-  if (error) {
-    console.error("[contact] supabase error:", error.message);
+  if (!saved && !emailed) {
     return NextResponse.json({ ok: false, error: "Não foi possível enviar agora. Tente novamente." }, { status: 500 });
   }
 
