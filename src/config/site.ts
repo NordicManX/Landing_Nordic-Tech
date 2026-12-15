@@ -18,7 +18,8 @@ export const siteConfig = {
     // Para reativar, descomente e adicione o item em Contact.tsx e Footer.tsx.
     // linkedin: "https://www.linkedin.com/company/nordictech",
     address: "Guaratuba, PR - Brasil",
-    hours: "Seg a Seg, 24/7",
+    hours:
+      "Seg a Sab, 08:00 - 18:00, e plantão 24h para clientes com contrato de suporte.",
   },
 };
 
@@ -194,7 +195,10 @@ export const aboutInfo = {
 };
 
 export const steps = [
-  { title: "Contato", text: "Fale com a gente pelo WhatsApp ou formulário." },
+  {
+    title: "Contato",
+    text: "Fale com a gente pelo WhatsApp ou envie uma mensagem peloformulário.",
+  },
   {
     title: "Diagnóstico",
     text: "Entendemos sua necessidade e enviamos o orçamento.",
