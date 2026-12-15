@@ -67,7 +67,7 @@ export const services: Service[] = [
       "Programas essenciais",
       "Antivírus configurado",
     ],
-    price: "R$ 150,00",
+    price: "R$ 120,00",
     priceNote: "valor fixo",
   },
   {
@@ -81,7 +81,7 @@ export const services: Service[] = [
       "Restauração dos arquivos",
       "Conferência final com você",
     ],
-    price: "R$ 199,00",
+    price: "R$ 180,00",
     priceNote: "valor fixo",
     highlight: true,
   },
@@ -140,7 +140,7 @@ export const services: Service[] = [
       "Instalação do sistema",
       "Garantia de montagem",
     ],
-    price: "A partir de R$ 150",
+    price: "A partir de R$ 130,00",
     priceNote: "mão de obra (peças à parte)",
   },
   {
@@ -155,7 +155,7 @@ export const services: Service[] = [
       "Testes de estresse e overclock seguro",
       "Garantia de montagem",
     ],
-    price: "A partir de R$ 290,00",
+    price: "A partir de R$ 300,00",
     priceNote: "mão de obra (peças à parte)",
   },
 ];
@@ -169,7 +169,7 @@ export const aboutInfo = {
   ],
   stats: [
     { value: "+5", label: "anos de experiência" },
-    { value: "+300", label: "clientes atendidos" },
+    { value: "+400", label: "clientes atendidos" },
     { value: "+1000", label: "serviços realizados" },
     { value: "24h", label: "resposta média" },
   ],
