@@ -20,7 +20,7 @@ export default function Hero() {
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-lg text-muted">
-          Formatação, backup, gerenciamento de servidores e redes, e montagem de PCs sob medida.
+          Formatação, backup, gerenciamento de servidores e redes, montagem de PCs sob medida e desenvolvimento de sites e sistemas.
           Atendimento próximo, preços transparentes e foco em resultado.
         </p>
 

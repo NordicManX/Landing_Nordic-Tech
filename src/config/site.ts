@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Nordic Tech",
   tagline: "Tecnologia que simplifica o seu negócio",
   description:
-    "Nordic Tech: soluções em TI para empresas e pessoas.  Gerenciamento de servidores e redes, formatação, backup, montagem de PCs para escritório e gamer.",
+    "Nordic Tech: soluções em TI para empresas e pessoas.  Gerenciamento de servidores e redes, formatação, backup, montagem de PCs para escritório e gamer, desenvolvimento de sites e sistemas web.",
   // TODO: troque pela URL real do seu site
   url: "https://www.nordictech.com.br",
   contact: {
@@ -14,7 +14,7 @@ export const siteConfig = {
     email: "contato@nordictech.com.br",
     instagram: "https://instagram.com/nordictech.gtba",
     instagramHandle: "@nordictech.gtba",
-    // LinkedIn desativado por enquanto (o \u00edcone LinkedinIcon continua em components/icons.tsx).
+    // LinkedIn desativado por enquanto (o ícone LinkedinIcon continua em components/icons.tsx).
     // Para reativar, descomente e adicione o item em Contact.tsx e Footer.tsx.
     // linkedin: "https://www.linkedin.com/company/nordictech",
     address: "Guaratuba, PR - Brasil",
@@ -42,7 +42,9 @@ export type ServiceIcon =
   | "server"
   | "network"
   | "office"
-  | "gamer";
+  | "gamer"
+  | "web"
+  | "system";
 
 export type Service = {
   id: string;
@@ -158,6 +160,36 @@ export const services: Service[] = [
     ],
     price: "A partir de R$ 300,00",
     priceNote: "mão de obra (peças à parte)",
+  },
+  {
+    id: "sites-landing-pages",
+    icon: "web",
+    title: "Desenvolvimento de Sites e Landing Pages",
+    description:
+      "Presença digital profissional, rápida e pronta para converter visitantes em clientes.",
+    features: [
+      "Design moderno e responsivo",
+      "Otimizado para o Google (SEO)",
+      "Formulário de contato e WhatsApp",
+      "Publicação e suporte inicial",
+    ],
+    price: "A partir de R$ 750,00",
+    priceNote: "varia conforme o escopo do projeto",
+  },
+  {
+    id: "sistemas-web",
+    icon: "system",
+    title: "Desenvolvimento de Sistemas Web",
+    description:
+      "Sistemas sob medida para automatizar e organizar os processos da sua empresa.",
+    features: [
+      "Levantamento de requisitos",
+      "Painel administrativo e relatórios",
+      "Login e controle de acessos",
+      "Hospedagem, manutenção e suporte",
+    ],
+    price: "Sob consulta",
+    priceNote: "orçamento personalizado conforme o projeto",
   },
 ];
 

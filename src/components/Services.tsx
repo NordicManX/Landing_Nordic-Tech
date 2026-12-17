@@ -7,6 +7,8 @@
   RefreshCw,
   Server,
   Gamepad2,
+  Globe,
+  AppWindow,
   type LucideIcon,
 } from "lucide-react";
 import { services, whatsappLink, type ServiceIcon } from "@/config/site";
@@ -20,6 +22,8 @@ const icons: Record<ServiceIcon, LucideIcon> = {
   network: Network,
   office: Monitor,
   gamer: Gamepad2,
+  web: Globe,
+  system: AppWindow,
 };
 
 export default function Services() {
